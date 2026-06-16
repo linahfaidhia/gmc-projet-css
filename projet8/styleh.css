@@ -1,0 +1,39 @@
+ h1{
+    color: blue;
+    background-color: rgb(92, 171, 70);
+      }
+ul{
+        display: inline;
+      }
+div{
+display: block;
+}
+h2{
+  height: 100px;
+  width: 100px;
+  background: red;
+  color: white;
+  background-color: rgb(168, 146, 166);
+}
+h1{
+            font-size: 50px
+        }
+#blue-bordered {
+    border: 5px dashed rgb(255, 174, 0);
+}
+#lina{
+  background-color: rgb(226, 43, 156);
+}
+#lol{
+  background-color: rgb(168, 226, 43);
+}
+#opp{
+  background-color: rgb(171, 226, 43);
+}
+
+body{
+  background-color: rgb(204, 183, 206);
+}
+#ul:hover{
+font-size: larger;
+}
